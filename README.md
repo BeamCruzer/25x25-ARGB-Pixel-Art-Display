@@ -2,13 +2,15 @@
 
 A 625-pixel display assembled from individually mounted addressable LED strips. The matrix runs WLED on an ESP8266-WROOM module, with an RCWL-0516 microwave motion sensor and modified WLED firmware that turns the display on when motion is detected. The enclosure and diffuser system use custom 3D printed parts.
 
-![Praying emoji pixel art on the completed display](images/praying-emoji.jpg)
+| Mario pixel art | Music pixel art |
+| --- | --- |
+| ![Mario pixel art on the display](images/mario-pixel-art.webp) | ![Music themed pixel art on the display](images/music-pixel-art.webp) |
 
 ## Demo
 
 ![Animated preview of the pixel art display](media/demo.gif)
 
-The GIF shows the opening 30 seconds. [Watch the complete demo video on Google Drive](https://drive.google.com/file/d/1s2OSM8mYexxWKGU6o5BOA6peZ5DG-EFl/view).
+The GIF is a low-frame-rate, compressed preview and appears choppy compared with the display in real life. The actual animations are much smoother. [Watch the complete Drive video for the real motion and appearance](https://drive.google.com/file/d/1s2OSM8mYexxWKGU6o5BOA6peZ5DG-EFl/view).
 
 ## Hardware
 
