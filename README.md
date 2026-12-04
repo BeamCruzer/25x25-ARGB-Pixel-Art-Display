@@ -33,7 +33,7 @@ The display is **not a ready-made 25×25 LED PCB**. ARGB strip sections were stu
 
 WLED drives the display animations and pixel art through the ESP8266-WROOM. The RCWL-0516 detects movement; the modified WLED firmware uses that input to switch the display on only when motion is detected. The demo includes an off interval and several animations. The firmware source or binary is not in the supplied project folder, so this repository documents the hardware and CAD without presenting an unverified firmware build.
 
-| Mario pixel art | Pixel art with the assembled display |
+| Mario pixel art (Without Diffuser) | Hand Emoji (Without Diffuser) |
 | --- | --- |
 | ![Mario pixel art on the LED grid](images/mario.jpg) | ![Completed pixel display showing an emoji](images/praying-emoji.jpg) |
 
